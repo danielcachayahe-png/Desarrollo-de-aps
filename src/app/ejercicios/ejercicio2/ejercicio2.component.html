@@ -1,0 +1,19 @@
+<div class="contenedor">
+  <h2>Calculadora</h2>
+
+  <div class="formulario">
+    <input type="number" [(ngModel)]="numero1" placeholder="Número 1" />
+    <input type="number" [(ngModel)]="numero2" placeholder="Número 2" />
+  </div>
+
+  <div class="botones">
+    <button (click)="operar('suma')">Sumar</button>
+    <button (click)="operar('resta')">Restar</button>
+    <button (click)="operar('multiplicacion')">Multiplicar</button>
+    <button (click)="operar('division')">Dividir</button>
+  </div>
+
+  <div class="resultado" *ngIf="resultado !== null">
+    <p>Resultado: <strong>{{ resultado }}</strong></p>
+  </div>
+</div>

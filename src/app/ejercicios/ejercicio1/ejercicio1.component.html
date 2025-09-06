@@ -1,0 +1,15 @@
+<div class="contenedor">
+  <h2>Lista Ejercicio 1</h2>
+
+  <div class="formulario">
+    <input [(ngModel)]="nuevaTarea" placeholder="Escribe una tarea..." />
+    <button (click)="agregarTarea()">Agregar</button>
+  </div>
+
+  <ul class="lista">
+    <li *ngFor="let tarea of tareas; let i = index">
+      <span>{{ tarea }}</span>
+      <button class="eliminar" (click)="eliminarTarea(i)">❌</button>
+    </li>
+  </ul>
+</div>

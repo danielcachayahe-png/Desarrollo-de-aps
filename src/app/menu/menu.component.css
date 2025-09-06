@@ -1,0 +1,43 @@
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* ocupa toda la pantalla */
+  text-align: center;
+}
+
+.boton {
+  font-size: 2rem;       /* texto grande */
+  padding: 1rem 2rem;    /* espacio interno */
+  border: none;
+  border-radius: 10px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.boton:hover {
+  background-color: #125a9c;
+}
+
+.lista {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.lista li {
+  margin: 10px 0;
+}
+
+.lista a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: #1976d2;
+}
+
+.lista a:hover {
+  text-decoration: underline;
+}

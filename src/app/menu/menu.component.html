@@ -1,0 +1,9 @@
+<div class="contenedor">
+  <button class="boton" (click)="mostrar = !mostrar">Menú</button>
+
+  <ul *ngIf="mostrar" class="lista">
+    <li><a routerLink="/ejercicio1">Ejercicio 1</a></li>
+    <li><a routerLink="/ejercicio2">Ejercicio 2</a></li>
+    <li><a routerLink="/ejercicio3">Ejercicio 3</a></li>
+  </ul>
+</div>
